@@ -8,7 +8,7 @@ const __dirname = path.dirname(__filename);
 
 const decompress = async () => {
   const sourceFile = path.join(__dirname, "files", "archive.gz");
-  const destinationFile = path.join(__dirname, "files", "fileToCompress.txt ");
+  const destinationFile = path.join(__dirname, "files", "fileToCompress.txt");
   const readableStream = createReadStream(sourceFile);
   const writableStream = createWriteStream(destinationFile);
   const gunzip = zlib.createGunzip();
